@@ -1,7 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { parseUnits } from 'viem';
-import { getTokensByChainId, type Token } from '@y0exchange/shared/tokens';
+import { getTokensByChainId, type Token } from '../lib/shared-tokens.js';
 import { resolveSession, getApiKey, getSigningServiceUrl } from '../lib/session.js';
 
 const NATIVE_PLACEHOLDER = '0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE';

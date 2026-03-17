@@ -1,8 +1,8 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { erc20Abi, formatUnits } from 'viem';
-import { getChain } from '@y0exchange/shared/chains';
-import { getTokensByChainId } from '@y0exchange/shared/tokens';
+import { getChain } from '../lib/shared-chains.js';
+import { getTokensByChainId } from '../lib/shared-tokens.js';
 import { getPublicClient } from '../lib/viem.js';
 import { tryResolveAddress } from '../lib/session.js';
 

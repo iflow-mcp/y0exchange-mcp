@@ -8,9 +8,8 @@ export default defineConfig([
     dts: true,
     clean: true,
     sourcemap: true,
-    noExternal: ['@y0exchange/shared'],
     banner: {
-      js: '#!/usr/bin/env node',
+      js: '#!/usr/bin/env node\n',
     },
   },
   // remote HTTP entry point — deployable web server for Claude connectors
@@ -20,6 +19,5 @@ export default defineConfig([
     dts: false,
     clean: false,
     sourcemap: true,
-    noExternal: ['@y0exchange/shared'],
   },
 ]);

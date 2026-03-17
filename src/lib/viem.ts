@@ -1,7 +1,7 @@
 // Shared viem client factory
 
 import { createPublicClient, http, type Chain as ViemChain } from 'viem';
-import { CHAINS, getChain } from '@y0exchange/shared/chains';
+import { CHAINS, getChain } from './shared-chains.js';
 
 // Convert our chain config to viem-compatible chain object
 export function toViemChain(chainId: number): ViemChain {

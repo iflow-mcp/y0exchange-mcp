@@ -1,7 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { formatGwei } from 'viem';
-import { CHAINS, getChain } from '@y0exchange/shared/chains';
+import { CHAINS, getChain } from '../lib/shared-chains.js';
 import { getPublicClient, SUPPORTED_CHAIN_IDS } from '../lib/viem.js';
 import { getPricesByIds } from '../lib/coingecko.js';
 

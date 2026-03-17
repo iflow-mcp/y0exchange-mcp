@@ -1,7 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { parseUnits } from 'viem';
-import { getTokensByChainId, type Token } from '@y0exchange/shared/tokens';
+import { getTokensByChainId, type Token } from '../lib/shared-tokens.js';
 
 const ONEINCH_API_KEY = process.env.ONEINCH_API_KEY;
 const ZEROX_API_KEY = process.env.ZEROX_API_KEY;

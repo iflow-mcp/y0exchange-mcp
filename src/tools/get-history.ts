@@ -1,7 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { formatUnits } from 'viem';
-import { getChain } from '@y0exchange/shared/chains';
+import { getChain } from '../lib/shared-chains.js';
 import { cacheGet, cacheSet } from '../lib/cache.js';
 import { tryResolveAddress } from '../lib/session.js';
 

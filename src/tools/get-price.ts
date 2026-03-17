@@ -1,6 +1,6 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
-import { ALL_TOKENS } from '@y0exchange/shared/tokens';
+import { ALL_TOKENS } from '../lib/shared-tokens.js';
 import { getPricesByIds } from '../lib/coingecko.js';
 
 // Resolve symbol or coingecko ID to coingecko ID

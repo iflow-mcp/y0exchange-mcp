@@ -1,6 +1,6 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
-import { getTokensByChainId, type Token } from '@y0exchange/shared/tokens';
+import { getTokensByChainId, type Token } from '../lib/shared-tokens.js';
 import { resolveSession, getApiKey, getSigningServiceUrl } from '../lib/session.js';
 
 function findToken(query: string, chainId: number): Token | undefined {
